@@ -5,7 +5,6 @@ PEMÁP_2028/X;;Prémium Euró Magyar Állampapír 2028/X;EUR;JSON feed url: http
 PEMÁP_2028/Y;;Prémium Euró Magyar Állampapír 2028/Y;EUR;JSON feed url: https://cdn.jsdelivr.net/gh/havasd/pp-data@main/mak/pemap_2028_y_eur.json
 EMÁP_2028/U;;Euro Magyar Állampapír 2028/U;EUR;JSON feed url: https://cdn.jsdelivr.net/gh/havasd/pp-data@main/mak/emap_2028_u_eur.json
 EMÁP_2029/U;;Euro Magyar Állampapír 2029/U;EUR;JSON feed url: https://cdn.jsdelivr.net/gh/havasd/pp-data@main/mak/emap_2029_u_eur.json
-DKJ261223;;Diszkont Kincstárjegy D261223;HUF;JSON feed url: https://cdn.jsdelivr.net/gh/havasd/pp-data@main/mak/dkj_d261223.json
 DKJ270120;;Diszkont Kincstárjegy D270120;HUF;JSON feed url: https://cdn.jsdelivr.net/gh/havasd/pp-data@main/mak/dkj_d270120.json
 DKJ270217;;Diszkont Kincstárjegy D270217;HUF;JSON feed url: https://cdn.jsdelivr.net/gh/havasd/pp-data@main/mak/dkj_d270217.json
 DKJ270331;;Diszkont Kincstárjegy D270331;HUF;JSON feed url: https://cdn.jsdelivr.net/gh/havasd/pp-data@main/mak/dkj_d270331.json
